@@ -1,6 +1,6 @@
 import os
 
-# Running-late excuse, first draft: zero dignity lands harder than my dignity.
+# Running-late excuse, revised: zero dignity lands harder than my dignity.
 ENTRY = "Sorry I'm late: my cat fell asleep on my clean shirt, forcing a high-stakes hostage negotiation involving tuna, a lint roller, and zero dignity."
 
 
